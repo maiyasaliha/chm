@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desktop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/desktop.css">
+</head>
+<body>
+<main id="desk" aria-label="Desktop">
+  <svg class="wall" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 210 C180 120 330 150 470 190 S760 120 920 160 1110 200 1200 170 V400 H0Z" fill="#b5d3ad"/>
+    <path d="M0 270 C160 220 300 230 450 262 S760 300 900 250 1100 220 1200 246 V400 H0Z" fill="#9bc29a"/>
+    <path d="M0 330 C220 300 400 320 600 338 S960 356 1200 316 V400 H0Z" fill="#86b48a"/>
+  </svg>
+  <div class="icons" role="list" id="icons"></div>
+</main>
+<div id="ss" hidden aria-label="Screen saver. Drag the cube to spin it. Click elsewhere or press Escape to return."><canvas></canvas><p class="note">Click anywhere else to return</p></div>
+<nav id="bar" aria-label="Taskbar"><div class="apps" id="tasks"></div><div class="clock" id="clock"></div></nav>
+
+<script type="module" src="js/desktop.js"></script>
+</body>
+</html>
