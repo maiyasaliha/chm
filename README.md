@@ -8,7 +8,7 @@ An exhibition site for *Can't Help Myself*, a series of small programs about the
 
 ## Overview
 
-The site looks like a plain home computer. Each artwork is an app: open it and it runs, with tabs for its source code and my artist notes. Leave the computer alone and it fades into a screensaver: a padded cell with a glass cube and a small figure trapped inside, which falls whichever way you spin the cube.
+The site looks like a plain home computer. Each artwork is an app: open it and it runs, with tabs for its source code and my artist notes. Leave the computer alone and it fades into a screensaver: a padded cell with a glass cube and a small figure trapped inside, yours to wiggle and abuse as you see fit.
 
 The first piece is [The Diary](https://github.com/maiyasaliha/TheDiary), a command-line diary whose entries corrupt each time they are recalled.
 
